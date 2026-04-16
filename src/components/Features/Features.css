@@ -1,0 +1,10 @@
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px;
+}
+.feature-box {
+  background: #ddd;
+  padding: 20px;
+  border-radius: 8px;
+}
